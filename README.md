@@ -17,7 +17,7 @@ A transparent, dynamic Excel valuation model estimating the Defined Benefit Obli
 | **Discount Rate +50 bps (5.40%)** | **$39,296,307** | **−$3,853,517 (−8.93%)** |
 | **Implied Effective Duration** | **~19.2 years** | Driven by high active share (70%) and young average age (49.4) |
 
-Because 70% of the census consists of active members with a relatively young average age (49.4), cash flows are weighted further into the future, resulting in a long effective duration (~19.2 years) and pronounced sensitivity to discount rate shifts.
+Active members account for 70% of the plan population and have an average age of 43.1 years. Since most of their pension payments occur well into the future, the plan is particularly sensitive to changes in discount rates.
 
 ## Plan Design & Valuation Assumptions
 
