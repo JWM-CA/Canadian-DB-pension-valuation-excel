@@ -38,6 +38,7 @@ Because 70% of the census consists of active members with a relatively young ave
 
 *Individual benefit projection and DBO lookup using Named Ranges (`PVTable`, `BaseDBO`, `MemberStatus`) for clean formula auditability.*
 
+<img width="1266" height="521" alt="image" src="https://github.com/user-attachments/assets/ddc02479-3f8d-469b-967e-1c14a486e085" />
 <img width="919" height="537" alt="image" src="https://github.com/user-attachments/assets/90a92bcd-a92b-420a-9f40-abf8a6b03823" />
 *CPM2014 backward recursion around age 65 showing the transition from deferred to immediate annuity-due factors.*
 
